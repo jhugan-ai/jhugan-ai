@@ -1,9 +1,8 @@
 <div align="center">
 
-
 # Hey, I'm Jeffrey 👋
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=22&duration=3000&pause=900&color=3DDC97&center=true&vCenter=true&width=680&lines=Business+development+by+day%2C+builder+by+night.;I+build+AI+tools+for+Detroit+entrepreneurs.;From+idea+to+working+demo+in+a+day.)](https://github.com/huganc2-code/detroit-business-scout)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=22&duration=3000&pause=900&color=3DDC97&center=true&vCenter=true&width=680&lines=Business+development+by+day%2C+AI+builder+by+night.;I+build+AI+tools+for+Detroit+entrepreneurs.;From+idea+to+working+demo+in+a+day.)](https://github.com/huganc2-code/detroit-business-scout)
 
 📍 Metro Detroit, MI
 
@@ -20,7 +19,7 @@ Built at the **Claude Community × Tavily Build Day** in Detroit, December 2026.
 
 ### 🧭 Where I'm coming from
 
-I work in sales and business development, so I spend my days talking to customers and figuring out what they actually need. Now I build tools for that problem: help people make smarter calls faster, starting with small businesses in my city.
+I work in business development, so I spend my days talking to customers and figuring out what they actually need. At night I build AI tools for that problem: helping people make smarter calls faster, starting with small businesses in my city.
 
 ### 🛠️ What I build with
 

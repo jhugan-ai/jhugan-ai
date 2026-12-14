@@ -3,7 +3,7 @@
 
 # Hey, I'm Jeffrey 👋
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=22&duration=3000&pause=900&color=3DDC97&center=true&vCenter=true&width=560&lines=Sales+pro+by+day%2C+builder+by+night.;I+build+AI+tools+for+Detroit+entrepreneurs.;From+idea+to+working+demo+in+a+day.)](https://github.com/huganc2-code/detroit-business-scout)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=22&duration=3000&pause=900&color=3DDC97&center=true&vCenter=true&width=680&lines=Business+development+by+day%2C+builder+by+night.;I+build+AI+tools+for+Detroit+entrepreneurs.;From+idea+to+working+demo+in+a+day.)](https://github.com/huganc2-code/detroit-business-scout)
 
 📍 Metro Detroit, MI
 
